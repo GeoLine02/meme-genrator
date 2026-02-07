@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Jokes Generator | Meme Edition</title>
+    <meta name="description" content="Generate hilarious dark humor jokes with customizable meme templates">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Inter:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="floating-skull skull-1">💀</div>
+        <div class="floating-skull skull-2">☠️</div>
+        <div class="floating-skull skull-3">💀</div>
+        <div class="floating-skull skull-4">👻</div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="skull-icon">💀</span>
+                Dark Jokes Generator
+                <span class="skull-icon">💀</span>
+            </h1>
+            <p class="subtitle">Generate twisted humor with style</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Template Selection -->
+            <section class="template-section">
+                <h2 class="section-title">Choose Your Meme Template</h2>
+                <div class="template-grid" id="templateGrid">
+                    <!-- Templates will be inserted by JS -->
+                </div>
+            </section>
+
+            <!-- Generate Button -->
+            <div class="generate-section">
+                <button class="generate-btn" id="generateBtn">
+                    <span class="btn-icon">🎲</span>
+                    <span class="btn-text">Generate Dark Joke</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+
+            <!-- Meme Output -->
+            <section class="output-section" id="outputSection">
+                <div class="meme-container" id="memeContainer">
+                    <div class="meme-card" id="memeCard">
+                        <div class="meme-image-wrapper">
+                            <img src="" alt="Meme template" class="meme-image" id="memeImage">
+                            <div class="meme-text top-text" id="topText"></div>
+                            <div class="meme-text bottom-text" id="bottomText"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="action-buttons">
+                    <button class="action-btn shuffle-btn" id="shuffleBtn" title="New joke, same template">
+                        🔀 Shuffle Joke
+                    </button>
+                    <button class="action-btn copy-btn" id="copyBtn" title="Copy joke text">
+                        📋 Copy Text
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p class="warning">⚠️ Warning: Dark humor ahead. Viewer discretion advised.</p>
+            <p class="credit">Made with 🖤 and questionable morals</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
